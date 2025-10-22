@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+venv/
+.env/
+
+# Data (do not commit datasets)
+data/
+!data/README.md
+
+# Artifacts / logs
+*.pt
+*.pth
+*.joblib
+*.csv
+*.log
+experiments/
+submissions/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
